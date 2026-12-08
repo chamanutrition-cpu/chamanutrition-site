@@ -1,0 +1,8 @@
+# Chama Nutrition
+
+> Premium Canadian men's health supplement brand. Ignite North is a testosterone-support formula with 9 clinically-studied ingredients made in Canada (NPN 80088086).
+
+## Pages
+
+- [Home](/): Ignite North product landing page — benefits, ingredients, science, reviews, FAQ, and free 7-day testosterone-optimization meal plan.
+- [Thank You](/thank-you): Confirmation page shown after subscribing to the free meal plan.
